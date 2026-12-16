@@ -19,9 +19,9 @@
   "available": true,
   "bio": "Yoddha The Powerhouse is a premium fitness and sports development centre dedicated to building strength, discipline, and performance. Offering world-class gym facilities, personal training, MMA, boxing, athlete development, nutrition, and recovery services, Yoddha goes beyond traditional fitness to help individuals unlock their full potential. Our mission is to build stronger bodies, sharper minds, and confident champions.",
   "stats": [
-    { "value": "4+",  "label": "Years Experience" },
-    { "value": "20+", "label": "Projects Completed" },
-    { "value": "3",   "label": "Companies" }
+    { "value": "3+",  "label": "Years Experience" },
+    { "value": "100+", "label": "Training Completed" },
+    { "value": "2",   "label": "OUTLETS" }
   ],
   "skills": [
     "Full Stack Engineer",

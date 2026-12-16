@@ -175,9 +175,8 @@ export default function Home() {
           <AboutSection />
           <ProjectsSection />
           <WorkExperienceSection />
-        
+          <YoddhaAchivers />
           <PublicationsFooterSection />
-            <YoddhaAchivers />
         </div>
       </main>
     </>
