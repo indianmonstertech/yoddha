@@ -125,8 +125,7 @@ export default function Image() {
               marginBottom: 34,
             }}
           >
-            Building cinematic digital experiences with modern web
-            technologies & AI.
+           Training the Students
           </div>
 
           {/* TAGS */}
@@ -139,10 +138,10 @@ export default function Image() {
             }}
           >
             {[
-              'AI Architect',
-              'Full Stack',
-              'Next.js',
-              'MERN Stack',
+              'Gym',
+              'BodyBuilding',
+              'Training',
+              'Boxing',
             ].map((tag) => (
               <div
                 key={tag}

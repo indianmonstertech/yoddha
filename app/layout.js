@@ -33,17 +33,9 @@ export const metadata = {
     template: '%s | YODDHA',
   },
   description:
-    'Full Stack Engineer with 4+ years building scalable web and AI-powered systems using MERN, Next.js, and Python. Available worldwide for collaborations.',
+    'Hello! I am Badalsinh, an IT Engineer turned passionate fitness coach and educator.',
   keywords: [
     'YODDHA',
-    'Full Stack Developer',
-    'Software Engineer',
-    'MERN Stack',
-    'Next.js Developer',
-    'React Developer',
-    'Node.js',
-    'AI Systems',
-    'Portfolio',
     'India',
   ],
   authors: [{ name: 'YODDHA', url: SITE_URL }],
@@ -55,13 +47,13 @@ export const metadata = {
     siteName: 'YODDHA',
     title: 'YODDHA | THE POWERHOUSE',
     description:
-      'Full Stack Engineer with 4+ years building scalable web and AI-powered systems using MERN, Next.js, and Python. Available worldwide for collaborations.',
+      'Hello! I am Badalsinh, an IT Engineer turned passionate fitness coach and educator.',
     images: [
       {
         url: '/opengraph-image',
         width: 1200,
         height: 630,
-        alt: 'YODDHA | Full Stack Developer Portfolio',
+        alt: 'YODDHA | The Power House',
       },
     ],
   },
@@ -119,7 +111,7 @@ export default function RootLayout({ children }) {
               '@type': 'Person',
               name: 'YODDHA',
               url: SITE_URL,
-              email: 'vaibhavkhush124@gmail.com',
+              email: 'yoddhathepowerhouse.com',
               jobTitle: 'Full Stack Developer',
               sameAs: [
                 'https://github.com/VaibhavKhushalani',

@@ -1,11 +1,11 @@
 {
-  "name": "cinematic-portfolio",
+  "name": "yoddha-powerhouse",
   "version": "0.1.0",
   "private": true,
   "author": {
-    "name": "Vaibhav Khushalani",
-    "email": "vaibhavkhush124@gmail.com",
-    "url": "https://github.com/VaibhavKhushalani"
+    "name": "Yoddha The power House",
+    "email": "yoddhathepowerhouse@gmail.com",
+    "url": "yoddhathepowerhouse.com"
   },
   "scripts": {
     "dev": "next dev",
