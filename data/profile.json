@@ -17,25 +17,19 @@
     "availability": "Worldwide"
   },
   "available": true,
-  "bio": "Yoddha The Powerhouse is a premium fitness and sports development centre dedicated to building strength, discipline, and performance. Offering world-class gym facilities, personal training, MMA, boxing, athlete development, nutrition, and recovery services, Yoddha goes beyond traditional fitness to help individuals unlock their full potential. Our mission is to build stronger bodies, sharper minds, and confident champions.",
+  "bio": "Hello! I am Badalsinh, an IT Engineer turned passionate fitness coach and educator. My mission is not simply to run a gym—it is to build disciplined, healthy, and physically resilient youth. I have earned an internationally recognized certification from the WSWCF Academy (World Street Workout and Calisthenics Federation) after completing its rigorous English-language curriculum and examinations. WSWCF is the world’s premier governing body setting international standards for calisthenics and bodyweight training. I firmly believe that combining scientific training, proper technique, and Indian values can transform any ordinary individual into an Olympic-caliber athlete. Yoddha The Powerhouse is the realization of years of experience, research, and a dream to give the youth of Deesa and Aseda a world-class athletic platform.",
   "stats": [
     { "value": "3+",  "label": "Years Experience" },
     { "value": "100+", "label": "Training Completed" },
     { "value": "2",   "label": "OUTLETS" }
   ],
   "skills": [
-    "Full Stack Engineer",
-    "AI Builder",
+    "GYM",
+    "BODYBUILDING",
     "Problem Solver",
-    "System Designer",
-    "MERN Stack",
-    "Next.js Dev",
-    "Python Dev",
-    "Microservices",
-    "Open Source",
-    "API Architect",
-    "LangChain",
-    "FastAPI"
+    "Calisthenics",
+    "BOXING"
+    
   ],
   "experience": [
     {

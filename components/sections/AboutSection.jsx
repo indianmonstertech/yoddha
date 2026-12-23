@@ -119,7 +119,7 @@ export default function AboutSection() {
       <div ref={contentRef} className={styles.content}>
 
         {/* Who I Am - label + infinite marquee */}
-        <p className={styles.whoLabel}>Who I Am</p>
+        <p className={styles.whoLabel}>Badalsinh (Badalsir) — Founder & Head Coach</p>
         <div className={styles.marqueeWrap}>
           <div className={styles.marqueeTrack}>
             {[...WHO_ITEMS, ...WHO_ITEMS].map((item, i) => (

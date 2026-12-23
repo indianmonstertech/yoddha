@@ -153,7 +153,7 @@
 }
 
 .bio {
-  font-size: clamp(1rem, 1.6vw, 1.6rem);
+  font-size: clamp(0.95rem, 1.45vw, 1.45rem);
   font-weight: 800;
   line-height: 1.42;
   color: #111;
@@ -213,7 +213,7 @@
   .socials      { flex-direction: column; margin-top: 0; gap: 0.4rem; }
   .socialLink   { width: 2rem; height: 2rem; font-size: 1rem; }
   .content      { padding: 1rem 1.25rem 0.75rem; overflow-y: auto; -webkit-overflow-scrolling: touch; }
-  .bio          { font-size: clamp(0.72rem, 3vw, 0.95rem); }
+  .bio          { font-size: clamp(0.68rem, 2.8vw, 0.9rem); }
   .marqueeWrap  { margin-bottom: 0.6rem; }
   .whoLabel     { font-size: 0.8rem; margin-bottom: 0.3rem; }
   .signature    { font-size: 3rem; bottom: -1rem; right: -0.5rem; }
@@ -223,6 +223,6 @@
   .section    { grid-template-columns: 35% 65%; }
   .photoCol   { padding: 5rem 1rem 2rem 1.5rem; }
   .content    { padding: 3rem 2rem 2rem; }
-  .bio        { font-size: clamp(0.85rem, 1.4vw, 1.2rem); }
+  .bio        { font-size: clamp(0.8rem, 1.3vw, 1.1rem); }
   .signature  { font-size: 4rem; }
 }

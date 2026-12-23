@@ -229,4 +229,9 @@
   .scrollCue   { bottom: 1.5rem; }
   .soundHint   { bottom: 4.5rem; right: 1rem; }
   .bgVideo     { display: none; }
+  .mainVideo   {
+    object-fit: contain;
+    object-position: center;
+    background: #050505;
+  }
 }
