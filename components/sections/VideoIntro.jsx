@@ -145,11 +145,11 @@ export default function VideoIntro() {
 
       {/* 5 - Landing text */}
       <div className={styles.heroContent}>
-        <p ref={greetRef} className={styles.eyebrow}>{content.site.tagline}</p>
+        {/* <p ref={greetRef} className={styles.eyebrow}>{content.site.tagline}</p> */}
         {/* <h1 ref={nameRef} className={styles.name}>
           {profile.name.first}<br />{profile.name.last}
         </h1> */}
-        <p ref={roleRef} className={styles.role}>{profile.roles.detailed}</p>
+        {/* <p ref={roleRef} className={styles.role}>{profile.roles.detailed}</p> */}
       </div>
 
       {/* 6 - Paused overlay */}
