@@ -119,7 +119,7 @@ export default function VideoIntro() {
 
       {/* 1 - Blurred ambient background */}
       <video
-        src="/assets/project.mp4"
+        src="/assets/title.mp4"
         autoPlay muted playsInline
         aria-hidden="true"
         className={styles.bgVideo}
@@ -129,7 +129,7 @@ export default function VideoIntro() {
       <video
         ref={videoRef}
         data-testid="intro-video"
-        src="/assets/project.mp4"
+        src="/assets/title.mp4"
         muted playsInline
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
@@ -146,9 +146,9 @@ export default function VideoIntro() {
       {/* 5 - Landing text */}
       <div className={styles.heroContent}>
         <p ref={greetRef} className={styles.eyebrow}>{content.site.tagline}</p>
-        <h1 ref={nameRef} className={styles.name}>
+        {/* <h1 ref={nameRef} className={styles.name}>
           {profile.name.first}<br />{profile.name.last}
-        </h1>
+        </h1> */}
         <p ref={roleRef} className={styles.role}>{profile.roles.detailed}</p>
       </div>
 
