@@ -168,7 +168,7 @@ export default function Home() {
       <Navbar />
       <main ref={mainRef} style={{ height: '100vh', overflowY: 'scroll', overscrollBehavior: 'none' }}>
         <div>
-          <VideoIntro />
+          {/* <VideoIntro /> */}
           <HeroSection />
           <AboutSection />
           <ProjectsSection />
