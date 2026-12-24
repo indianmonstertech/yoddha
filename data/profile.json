@@ -110,46 +110,113 @@
   "projects": [
     {
       "id": 1,
-      "title": "Gym & Strength Training",
-      "subtitle": "(Strength & Conditioning)",
-      "type": "OUR PROGRAMS",
-      "link": "https://artgenio.com/",
-      "image": "/assets/project22.jpg",
-      "tech": ["Next.js", "MongoDB", "NextAuth", "Google Gemini API", "Razorpay", "PayPal"],
-      "desc": "This is more than just a place to lift weights. Using international-standard equipment, free weights, and hybrid functional training (HYROX style), we scientifically develop your strength, stamina, and muscle mass. Every member receives a customized workout plan tailored to their body type and goals."
+      "slug": "bodybuilding",
+      "title": "Bodybuilding",
+      "subtitle": "Muscle Development & Conditioning",
+      "type": "Strength",
+      "logo": "/assets/program-bodybuilding.svg",
+      "image": "/assets/program-bodybuilding.svg",
+      "topics": ["Strength Foundations", "Muscle Building", "Training Split", "Recovery & Nutrition"],
+      "desc": "Build balanced muscle, strength, and confidence through progressive resistance training. Each phase combines structured exercise selection, controlled technique, recovery, and nutrition guidance for sustainable physique development."
     },
     {
       "id": 2,
-      "title": "MMA",
-      "subtitle": "Multi-User Portfolio Platform",
-      "type": "Platform",
-      "link": "https://easyfolio.wuwb.in",
-      "image": "/assets/project1.jpg",
-      "tech": ["Next.js", "TypeScript", "Drizzle ORM", "Turso (libSQL)", "NextAuth", "Cloudinary"],
-      "desc": "Full-stack multi-user portfolio platform enabling dynamic, database-driven portfolios with multiple themes. Role-based admin system, real-time content editing, PDF CV parsing, portfolio completion tracking."
+      "slug": "weightlifting",
+      "title": "Weightlifting",
+      "subtitle": "Technique, Strength & Speed",
+      "type": "Strength",
+      "logo": "/assets/program-weightlifting.svg",
+      "image": "/assets/program-weightlifting.svg",
+      "topics": ["Olympic Lifts", "Mobility", "Barbell Technique", "Explosive Strength"],
+      "desc": "Learn the fundamentals of Olympic weightlifting with an emphasis on safe positions, efficient technique, mobility, and explosive strength. Training progresses from simple drills to complete lifts and competition-ready coordination."
     },
-
     {
       "id": 3,
-      "title": "Calisthenics",
-      "subtitle": "Multi-User Portfolio Platform",
-      "type": "Platform",
-      "link": "https://easyfolio.wuwb.in",
-      "image": "/assets/cal1.webp",
-      "tech": ["Next.js", "TypeScript", "Drizzle ORM", "Turso (libSQL)", "NextAuth", "Cloudinary"],
-      "desc": "Full-stack multi-user portfolio platform enabling dynamic, database-driven portfolios with multiple themes. Role-based admin system, real-time content editing, PDF CV parsing, portfolio completion tracking."
+      "slug": "powerlifting",
+      "title": "Powerlifting",
+      "subtitle": "Squat, Bench & Deadlift",
+      "type": "Strength",
+      "logo": "/assets/program-powerlifting.svg",
+      "image": "/assets/program-powerlifting.svg",
+      "topics": ["Squat", "Bench Press", "Deadlift", "Competition Preparation"],
+      "desc": "Develop maximum strength in the squat, bench press, and deadlift. Structured programming focuses on technique, load progression, accessory work, and competition preparation for athletes at every experience level."
     },
-
-    
     {
       "id": 4,
-      "title": "Boxing",
-      "subtitle": "Multi-User Portfolio Platform",
-      "type": "Platform",
-      "link": "https://easyfolio.wuwb.in",
-      "image": "/assets/box.jpg",
-      "tech": ["Next.js", "TypeScript", "Drizzle ORM", "Turso (libSQL)", "NextAuth", "Cloudinary"],
-      "desc": "Full-stack multi-user portfolio platform enabling dynamic, database-driven portfolios with multiple themes. Role-based admin system, real-time content editing, PDF CV parsing, portfolio completion tracking."
+      "slug": "athletics",
+      "title": "Athletics",
+      "subtitle": "Speed, Agility & Endurance",
+      "type": "Performance",
+      "logo": "/assets/program-athletics.svg",
+      "image": "/assets/program-athletics.svg",
+      "topics": ["Sprint Mechanics", "Agility", "Endurance", "Athletic Conditioning"],
+      "desc": "Improve overall athletic performance through sprint mechanics, agility, endurance, and coordinated conditioning. Sessions are structured to build speed, power, mobility, and the capacity to perform under fatigue."
+    },
+    {
+      "id": 5,
+      "slug": "yoga",
+      "title": "Yoga",
+      "subtitle": "Mobility, Balance & Recovery",
+      "type": "Wellness",
+      "logo": "/assets/program-yoga.svg",
+      "image": "/assets/program-yoga.svg",
+      "topics": ["Mobility", "Breathwork", "Balance", "Active Recovery"],
+      "desc": "Build mobility, balance, and body awareness through guided yoga practice. The program combines breathwork, controlled strength, flexibility, and recovery-focused movement for athletes and beginners."
+    },
+    {
+      "id": 6,
+      "slug": "kicks",
+      "title": "Kicks",
+      "subtitle": "Kick Technique & Coordination",
+      "type": "Combat",
+      "logo": "/assets/program-kicks.svg",
+      "image": "/assets/program-kicks.svg",
+      "topics": ["Kick Fundamentals", "Balance", "Hip Mobility", "Combos & Timing"],
+      "desc": "Develop powerful, controlled kicks with strong balance and clean mechanics. Training covers stance, hip mobility, kick selection, combinations, timing, and defensive movement for martial arts performance."
+    },
+    {
+      "id": 7,
+      "slug": "flips",
+      "title": "Flips",
+      "subtitle": "Acrobatics & Spatial Control",
+      "type": "Acrobatics",
+      "logo": "/assets/program-flips.svg",
+      "image": "/assets/program-flips.svg",
+      "topics": ["Safe Progressions", "Air Awareness", "Landing Mechanics", "Acrobatic Control"],
+      "desc": "Learn acrobatic movement through safe, progressive drills that build air awareness, coordination, and landing control. Athletes develop confidence with structured preparation for flips and dynamic skills."
+    },
+    {
+      "id": 8,
+      "slug": "calisthenics",
+      "title": "Calisthenics",
+      "subtitle": "Bodyweight Skill & Control",
+      "type": "Bodyweight",
+      "logo": "/assets/program-calisthenics.svg",
+      "image": "/assets/program-calisthenics.svg",
+      "topics": ["Skill Progressions", "Bodyweight Strength", "Mobility & Control", "Handstand Training"],
+      "desc": "Develop strength, balance, and movement control using your own bodyweight. Progressive calisthenics coaching helps you master foundational skills before moving toward advanced pulls, pushes, levers, and handstand work."
+    },
+    {
+      "id": 9,
+      "slug": "sword",
+      "title": "Sword",
+      "subtitle": "Weapon Control & Footwork",
+      "type": "Martial Arts",
+      "logo": "/assets/program-sword.svg",
+      "image": "/assets/program-sword.svg",
+      "topics": ["Grip & Guard", "Weapon Control", "Footwork", "Forms & Combinations"],
+      "desc": "Train sword movement with an emphasis on grip, guard, weapon control, footwork, and precise combinations. Progressive drills build coordination, reaction speed, balance, and disciplined technique."
+    },
+    {
+      "id": 10,
+      "slug": "bo-staff",
+      "title": "Bo Staff",
+      "subtitle": "Staff Flow, Timing & Control",
+      "type": "Martial Arts",
+      "logo": "/assets/program-bo-staff.svg",
+      "image": "/assets/program-bo-staff.svg",
+      "topics": ["Staff Fundamentals", "Spinning Flow", "Footwork", "Forms & Timing"],
+      "desc": "Build control, timing, and fluid movement with the bo staff. Training combines foundational grips, spinning patterns, footwork, forms, and coordinated combinations for a complete movement practice."
     }
   ],
   "testimonials": [

@@ -11,11 +11,9 @@ import WorkExperienceSection from '@/components/sections/WorkExperienceSection'
 import YoddhaAchivers        from '@/components/sections/YoddhaAchivers'
 import PublicationsFooterSection from '@/components/sections/PublicationsFooterSection'
 import ScreenLoader from '@/components/sections/ScreenLoader'
-import profile               from '@/data/profile.json'
 
-// Snap: 0=video 1=hero 2=about 3..4=projects 5=work-exp 6=publications 7=footer (mobile: 6=publications 7=footer)
-const PROJECT_SLIDES = profile.projects.length
-const TOTAL          = 8 + PROJECT_SLIDES
+// Snap: 0=video 1=hero 2=about 3=programs 4=work-exp 5=achievers 6-8=footer
+const TOTAL = 9
 
 export default function Home() {
   const mainRef        = useRef(null)

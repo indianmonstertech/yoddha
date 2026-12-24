@@ -12,15 +12,15 @@ import profile from "@/data/profile.json";
 import styles from "@/styles/ui/Navbar.module.css";
 import { FaBars, FaTimes } from "react-icons/fa";
 
-// idx matches snap position in page.js (0=video,1=hero,2=about,3-4=projects,5=work-exp,6=publications,7=footer)
+// idx matches snap position in page.js
 const NAV_ITEMS = [
   { label: "Home", idx: 0 },
   { label: "About Yoddha", idx: 2 },
   { label: "Our Facilities", idx: 3 },
-  { label: "Training Programs", idx: 7 },
-  { label: "Athlete Development", idx: 8 },
-   { label: "Recovery Wellness", idx: 9 },
-  { label: "Yoddha Achievers", idx: 10 },
+  { label: "Training Programs", idx: 3 },
+  { label: "Athlete Development", idx: 5 },
+  { label: "Recovery Wellness", idx: 6 },
+  { label: "Yoddha Achievers", idx: 5 },
 ];
 
 function getIST() {
