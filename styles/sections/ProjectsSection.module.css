@@ -97,11 +97,6 @@
   object-fit: contain;
   object-position: center;
   padding: 0.45rem;
-  transition: transform 0.55s ease;
-}
-
-.card:hover .logo {
-  transform: scale(1.06);
 }
 
 .cardLabel {

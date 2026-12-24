@@ -128,17 +128,18 @@ export default function HeroSection() {
         {/* Eyebrow */}
         <div className={styles.greeting}>
           <p ref={greetRef} className={styles.greetText}>Welcome to</p>
-          <p ref={roleRef} className={styles.roleText}>{profile.roles.detailed}</p>
+          <p ref={roleRef} className={styles.roleText}>You're capable of more than you realize. Raise up.</p>
         </div>
 
         {/* Stacked Name */}
         <div className={styles.nameBlock}>
           <p ref={firstName} className={styles.name}>{profile.name.first}</p>
           <p ref={lastName}  className={styles.name}>{profile.name.last}</p>
+          
         </div>
 
         {/* Tag Pills */}
-        <div ref={pillsRef} className={styles.pills}>
+        {/* <div ref={pillsRef} className={styles.pills}>
           {profile.skills.map((tag, i) => (
             <Fragment key={tag}>
               <span className={styles.pill}>{tag}</span>
@@ -147,12 +148,12 @@ export default function HeroSection() {
               )}
             </Fragment>
           ))}
-        </div>
+        </div> */}
 
         {/* View Projects CTA */}
-        <button ref={ctaBtnRef} type="button" className={styles.viewBtn} onClick={handleViewProjects}>
-           View Facilities <FiArrowUpRight />
-        </button>
+        {/* <button ref={ctaBtnRef} type="button" className={styles.viewBtn} onClick={handleViewProjects}>
+           View Programs <FiArrowUpRight />
+        </button> */}
 
         {/* Stats Row */}
         <div ref={statsRef} className={styles.stats}>

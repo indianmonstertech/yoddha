@@ -21,6 +21,41 @@
     linear-gradient(0deg, rgba(8, 8, 8, 0.48) 0%, transparent 38%);
 }
 
+/* ─── Tagline Banner ─────────────────────────────────────── */
+.taglineBanner {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  height: clamp(6.5rem, 12vh, 9.5rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.taglineBannerImage {
+  object-fit: fill;
+  object-position: center;
+}
+
+.taglineBannerText {
+  position: relative;
+  z-index: 1;
+  width: 82%;
+  margin: 0;
+  color: #080808;
+  font-family: var(--font-baloo), sans-serif;
+  font-size: clamp(1rem, 2.15vw, 2.15rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.035em;
+  text-align: center;
+  white-space: nowrap;
+}
+
 /* ─── Photo ─────────────────────────────────────────────── */
 .photo {
   position: absolute;
@@ -112,6 +147,17 @@
   cursor: default;
   width: min(68vw, 65rem);
   --hero-name-size: clamp(5.5rem, 10.5vw, 11.5rem);
+}
+
+.taglineBanner {
+  height: clamp(5.5rem, 15svh, 8rem);
+}
+
+.taglineBannerText {
+  width: 94%;
+  font-size: clamp(0.78rem, 3.7vw, 1.1rem);
+  line-height: 1.12;
+  white-space: normal;
 }
 
 .greeting {

@@ -39,7 +39,7 @@ export default function ProjectsSection() {
             </span>
             <span className={styles.cardLabel}>
               <span className={styles.cardTitle}>{program.title}</span>
-              <span className={styles.cardType}>{program.type}</span>
+            
             </span>
           </Link>
         ))}
