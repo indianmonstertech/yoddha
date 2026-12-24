@@ -6,15 +6,15 @@
   },
   "email": "yoddhathepowerhouse.com",
   "phone": "+919664549820",
-  "tagline": "Building cinematic digital experiences with modern web technologies & AI.",
-  "description": "Building cinematic digital experiences, scalable systems, and AI-powered products with modern web technologies.",
+  "tagline": "Yoddha",
+  "description": "Hello! I am Badalsinh, an IT Engineer turned passionate fitness coach and educator",
   "roles": {
-    "short": "Software Developer",
+    "short": "Trainer",
     "detailed": "Gym · MMA · Calisthenics"
   },
   "location": {
-    "based": "India",
-    "availability": "Worldwide"
+    "based": "Gujarat",
+    "availability": "Deesa"
   },
   "available": true,
   "bio": "Hello! I am Badalsinh, an IT Engineer turned passionate fitness coach and educator. My mission is not simply to run a gym—it is to build disciplined, healthy, and physically resilient youth. I have earned an internationally recognized certification from the WSWCF Academy (World Street Workout and Calisthenics Federation) after completing its rigorous English-language curriculum and examinations. WSWCF is the world’s premier governing body setting international standards for calisthenics and bodyweight training. I firmly believe that combining scientific training, proper technique, and Indian values can transform any ordinary individual into an Olympic-caliber athlete. Yoddha The Powerhouse is the realization of years of experience, research, and a dream to give the youth of Deesa and Aseda a world-class athletic platform.",
@@ -110,13 +110,13 @@
   "projects": [
     {
       "id": 1,
-      "title": "Gym",
-      "subtitle": "AI Prompt Marketplace & Creator Platform",
-      "type": "SaaS",
+      "title": "Gym & Strength Training",
+      "subtitle": "(Strength & Conditioning)",
+      "type": "OUR PROGRAMS",
       "link": "https://artgenio.com/",
       "image": "/assets/project22.jpg",
       "tech": ["Next.js", "MongoDB", "NextAuth", "Google Gemini API", "Razorpay", "PayPal"],
-      "desc": "Full-scale AI-powered marketplace for influencers and businesses. Features a subscription-based Creator Hub with 6 AI tools,Payment integration support for both international and domestic payments, scalable backend with MongoDB, and a complete admin dashboard for managing users, prompts, and analytics."
+      "desc": "This is more than just a place to lift weights. Using international-standard equipment, free weights, and hybrid functional training (HYROX style), we scientifically develop your strength, stamina, and muscle mass. Every member receives a customized workout plan tailored to their body type and goals."
     },
     {
       "id": 2,

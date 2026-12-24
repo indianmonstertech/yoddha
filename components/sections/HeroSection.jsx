@@ -8,25 +8,12 @@ import { FiArrowUpRight } from 'react-icons/fi'
 import { gsap } from '@/lib/gsap'
 
 import profile from '@/data/profile.json'
-import content from '@/data/content.json'
 import styles from '@/styles/sections/HeroSection.module.css'
 
 const HeroBackground = dynamic(() => import('@/components/three/HeroBackground'), { ssr: false })
 
 const SOCIAL_ICON_MAP = { GitHub: FaGithub, LinkedIn: FaLinkedinIn, Instagram: FaInstagram }
 const SIDEBAR_LABELS  = ['Instagram', 'GitHub', 'LinkedIn']
-
-function splitTagline(text, highlight) {
-  if (!highlight) return [text]
-  const parts = text.split(highlight)
-  return parts.reduce((acc, part, i) => {
-    acc.push(part)
-    if (i < parts.length - 1) {
-      acc.push(<span key={i} className={styles.taglineAccent}>{highlight}</span>)
-    }
-    return acc
-  }, [])
-}
 
 export default function HeroSection() {
   const sectionRef     = useRef(null)
@@ -99,9 +86,10 @@ export default function HeroSection() {
       {/* Photo */}
       <div ref={photoRef} className={styles.photo}>
         <Image
-          src="/assets/herobg.png" alt={profile.name.full}
+          src="/assets/ninja-logo.svg" alt="Yoddha ninja logo"
           fill priority quality={100}
-          sizes="(min-width: 768px) 55vw, 100vw"
+          sizes="(min-width: 768px) 58vw, 100vw"
+          unoptimized
           className={styles.photoImg}
         />
       </div>
@@ -137,11 +125,10 @@ export default function HeroSection() {
       {/* Left Content Column */}
       <div className={styles.content}>
 
-        {/* Greeting */}
+        {/* Eyebrow */}
         <div className={styles.greeting}>
-          <p ref={greetRef} className={styles.greetText}>{"Hi, Welcome"}</p>
-            <p ref={greetRef} className={styles.greetText}>{"OUR WEBSITE"}</p>
-     
+          <p ref={greetRef} className={styles.greetText}>Welcome to</p>
+          <p ref={roleRef} className={styles.roleText}>{profile.roles.detailed}</p>
         </div>
 
         {/* Stacked Name */}
@@ -152,10 +139,10 @@ export default function HeroSection() {
 
         {/* Tag Pills */}
         <div ref={pillsRef} className={styles.pills}>
-          {content.hero.pills.map((tag, i) => (
+          {profile.skills.map((tag, i) => (
             <Fragment key={tag}>
               <span className={styles.pill}>{tag}</span>
-              {i < content.hero.pills.length - 1 && (
+              {i < profile.skills.length - 1 && (
                 <span className={styles.pillDot} aria-hidden="true" />
               )}
             </Fragment>
@@ -169,7 +156,7 @@ export default function HeroSection() {
 
         {/* Stats Row */}
         <div ref={statsRef} className={styles.stats}>
-          {[...profile.stats.slice(0, 2), content.hero.specialistStat].map(s => (
+          {profile.stats.map(s => (
             <div key={s.label} className={styles.statCard}>
               <span className={styles.statValue}>{s.value}</span>
               <span className={styles.statLabel}>{s.label}</span>
@@ -182,17 +169,15 @@ export default function HeroSection() {
       {/* Tagline + Availability Cards */}
       <div className={styles.cardsCol}>
         <div ref={taglineCardRef} className={styles.taglineCard}>
-          <p className={styles.taglineText}>
-            {splitTagline(profile.tagline, content.hero.taglineHighlight)}
-          </p>
-          <p className={styles.freelanceNote}>{content.hero.freelanceNote}</p>
+          <p className={styles.taglineText}>{profile.tagline}</p>
+          <p className={styles.freelanceNote}>{profile.description}</p>
         </div>
 
         {profile.available && (
           <div ref={availCardRef} className={styles.availCard}>
             <div className={styles.availHeader}>
               <span className={styles.availDot} />
-              <span className={styles.availStatus}>{content.hero.availableLabel}</span>
+              <span className={styles.availStatus}>Available</span>
             </div>
             <p className={styles.locationLine}>Based in {profile.location.based}</p>
             <p className={styles.locationLine}>Available {profile.location.availability}</p>

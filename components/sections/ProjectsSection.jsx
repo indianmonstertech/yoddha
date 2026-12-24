@@ -17,6 +17,8 @@ export default function ProjectsSection() {
   const progressRef = useRef(null)
   const [slideIdx, setSlideIdx] = useState(0)
 
+
+
   useEffect(() => {
     const section = sectionRef.current
     const track   = trackRef.current
@@ -113,7 +115,7 @@ export default function ProjectsSection() {
 
         {/* Top bar */}
         <div className={styles.topBar}>
-          <span className={styles.sectionLabel}>Projects</span>
+          <span className={styles.sectionLabel}>Our Program</span>
           <div className={styles.counter}>
             <span ref={counterRef} className={styles.cCur}>01</span>
             <span className={styles.cSep}> / </span>
