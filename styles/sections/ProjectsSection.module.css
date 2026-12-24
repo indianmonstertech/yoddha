@@ -2,7 +2,7 @@
   position: relative;
   z-index: 4;
   height: 100vh;
-  min-height: 650px;
+  min-height: 0;
   padding: clamp(5.5rem, 8vh, 7rem) clamp(1.25rem, 5vw, 4.5rem) clamp(2rem, 5vh, 3.5rem);
   background:
     radial-gradient(circle at 85% 15%, rgba(118, 24, 43, 0.42), transparent 32%),
@@ -135,9 +135,9 @@
 
 @media (min-width: 768px) and (max-width: 1023px) {
   .section {
-    height: auto;
-    min-height: 100svh;
-    overflow: visible;
+    height: 100vh;
+    min-height: 0;
+    overflow: hidden;
   }
 
   .grid {

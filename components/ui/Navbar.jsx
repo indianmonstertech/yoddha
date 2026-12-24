@@ -15,11 +15,12 @@ import { FaBars, FaTimes } from "react-icons/fa";
 // idx matches snap position in page.js
 const NAV_ITEMS = [
   { label: "Home", idx: 0 },
-  { label: "About Yoddha", idx: 2 },
+  { label: "About Yoddha", idx: 1 },
+  { label: "Our Team", idx: 2 },
   { label: "Our Facilities", idx: 3 },
   { label: "Training Programs", idx: 3 },
-  { label: "Athlete Development", idx: 5 },
-  { label: "Recovery Wellness", idx: 6 },
+  { label: "Athlete Development", idx: 6 },
+  { label: "Recovery Wellness", idx: 7 },
   { label: "Yoddha Achievers", idx: 5 },
 ];
 
@@ -38,7 +39,7 @@ function getIST() {
 export default function Navbar() {
   const [time, setTime] = useState(""); // '' on SSR - avoids hydration mismatch
   const [onIntro, setOnIntro] = useState(true);
-  const [onHero, setOnHero] = useState(false);
+  const [onHero, setOnHero] = useState(true);
   const [onDark, setOnDark] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const headerRef = useRef(null);
@@ -74,7 +75,7 @@ export default function Navbar() {
 
       const sectionIdx = Math.round(currentY / vh);
       setOnIntro(currentY < vh * 0.8);
-      setOnHero(sectionIdx === 1);
+      setOnHero(sectionIdx <= 1);
       setOnDark(sectionIdx >= 3);
 
       if (delta > 8 && !hidden.current) {

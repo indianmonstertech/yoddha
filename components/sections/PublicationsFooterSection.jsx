@@ -13,7 +13,7 @@ import profile from '@/data/profile.json'
 import content from '@/data/content.json'
 import styles from '@/styles/sections/PublicationsFooterSection.module.css'
 
-const PUBS = profile.publications
+const ATHLETE_DEVELOPMENT = profile.athleteDevelopment
 
 const SOCIAL_ICONS = {
   GitHub:    <FaGithub    size={13} />,
@@ -361,42 +361,34 @@ export default function PublicationsFooterSection() {
           <div ref={imageOverlayRef} className={styles.imageOverlay} />
         </div>
 
-        {/* ── Publication content (right of image) ── */}
+        {/* ── Athlete development content (right of image) ── */}
         <div ref={pubContentRef} className={styles.pubContent}>
-          <span className={styles.watermark} aria-hidden>WRITING</span>
+          <span className={styles.watermark} aria-hidden>ATHLETE</span>
 
           <div className={styles.pubHero}>
-            <p  ref={labelRef}   className={styles.label}>Research &amp; Writing</p>
-            <h2 ref={headingRef} className={styles.heading}>Athelete Development</h2>
+            <p ref={labelRef} className={styles.label}>Athlete Development</p>
+            <h2 ref={headingRef} className={styles.heading}>{ATHLETE_DEVELOPMENT.heading}</h2>
+            <p className={styles.developmentIntro}>{ATHLETE_DEVELOPMENT.intro}</p>
           </div>
 
           <div ref={dividerRef} className={styles.divider} />
 
           <div className={styles.list}>
-            {PUBS.map((pub, i) => (
-              <a
-                key={pub.id}
-                href={pub.link}
-                target="_blank"
-                rel="noopener noreferrer"
+            {ATHLETE_DEVELOPMENT.pillars.map((pillar, i) => (
+              <article
+                key={pillar.title}
                 ref={el => { itemRefs.current[i] = el }}
                 className={styles.item}
               >
-                <div className={styles.num}>0{i + 1}.</div>
+                <div className={styles.num}>0{i + 1}</div>
                 <div className={styles.itemBody}>
                   <div className={styles.itemTop}>
-                    <h3 className={styles.title}>{pub.title}</h3>
-                    <span className={styles.platform}>{pub.platform}</span>
+                    <h3 className={styles.title}>{pillar.title}</h3>
+                    <span className={styles.platform}>Core Pillar</span>
                   </div>
-                  <p className={styles.desc}>{pub.desc}</p>
+                  <p className={styles.desc}>{pillar.description}</p>
                 </div>
-                <div className={styles.itemRight}>
-                  <span className={styles.year}>{pub.year}</span>
-                  <span className={styles.readBtn}>
-                    Read <FiArrowUpRight size={11} />
-                  </span>
-                </div>
-              </a>
+              </article>
             ))}
           </div>
         </div>

@@ -6,13 +6,14 @@ import Navbar                from '@/components/ui/Navbar'
 import VideoIntro            from '@/components/sections/VideoIntro'
 import HeroSection           from '@/components/sections/HeroSection'
 import AboutSection          from '@/components/sections/AboutSection'
+import OurTeamSection        from '@/components/sections/OurTeamSection'
 import ProjectsSection       from '@/components/sections/ProjectsSection'
 import WorkExperienceSection from '@/components/sections/WorkExperienceSection'
 import YoddhaAchivers        from '@/components/sections/YoddhaAchivers'
 import PublicationsFooterSection from '@/components/sections/PublicationsFooterSection'
 import ScreenLoader from '@/components/sections/ScreenLoader'
 
-// Snap: 0=video 1=hero 2=about 3=programs 4=work-exp 5=achievers 6-8=footer
+// Snap: 0=hero 1=about 2=team 3=programs 4=work-exp 5=achievers 6-8=footer
 const TOTAL = 9
 
 export default function Home() {
@@ -171,6 +172,7 @@ export default function Home() {
           {/* <VideoIntro /> */}
           <HeroSection />
           <AboutSection />
+          <OurTeamSection />
           <ProjectsSection />
           <WorkExperienceSection />
           <YoddhaAchivers />

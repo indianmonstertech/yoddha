@@ -1,104 +1,107 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
 import Image from 'next/image'
 import { gsap } from '@/lib/gsap'
 import { FaGithub, FaLinkedinIn, FaMedium, FaInstagram, FaYoutube } from 'react-icons/fa'
+
 import profile from '@/data/profile.json'
 import styles from '@/styles/sections/AboutSection.module.css'
 
-const BIO      = profile.bio
-const WHO_ITEMS = profile.skills
+const ICON_MAP = {
+  GitHub: FaGithub,
+  LinkedIn: FaLinkedinIn,
+  Medium: FaMedium,
+  Instagram: FaInstagram,
+  YouTube: FaYoutube,
+}
 
-const ICON_MAP = { GitHub: FaGithub, LinkedIn: FaLinkedinIn, Medium: FaMedium, Instagram: FaInstagram, YouTube: FaYoutube }
-
-const SOCIALS = profile.socials.map(s => ({ Icon: ICON_MAP[s.label], href: s.href, label: s.label }))
+const SOCIALS = profile.socials
+  .map(social => ({
+    Icon: ICON_MAP[social.label],
+    href: social.href,
+    label: social.label,
+  }))
+  .filter(social => social.Icon)
 
 export default function AboutSection() {
-  const sectionRef  = useRef(null)
-  const photoRef    = useRef(null)
-  const contentRef  = useRef(null)
-  const socialsRef  = useRef(null)
-  const intervalRef = useRef(null)
-
-  const [typed, setTyped] = useState(0)
-  const [done,  setDone]  = useState(false)
+  const sectionRef = useRef(null)
+  const photoRef = useRef(null)
+  const contentRef = useRef(null)
+  const socialsRef = useRef(null)
 
   useEffect(() => {
     const section = sectionRef.current
-    if (!section) return
-
     const scroller = document.querySelector('main')
-    if (!scroller) return
+    if (!section || !scroller) return
 
     let isActive = false
 
-    function resetAnim() {
-      clearInterval(intervalRef.current)
-      gsap.killTweensOf(photoRef.current)
-      gsap.killTweensOf(contentRef.current)
-      const socialIcons = socialsRef.current?.querySelectorAll('a') ?? []
-      gsap.killTweensOf(socialIcons)
-      gsap.set(photoRef.current,   { opacity: 0, x: -50 })
-      gsap.set(contentRef.current, { opacity: 0, y:  40 })
-      gsap.set(socialIcons, { opacity: 0, y: 20 })
-      setTyped(0)
-      setDone(false)
+    function resetAnimation() {
+      gsap.killTweensOf([photoRef.current, contentRef.current])
+      gsap.set(photoRef.current, { opacity: 0, x: -40 })
+      gsap.set(contentRef.current, { opacity: 0, y: 30 })
+      gsap.set(socialsRef.current?.querySelectorAll('a') ?? [], { opacity: 0, y: 12 })
     }
 
-    function playAnim() {
-      resetAnim()
-      gsap.to(photoRef.current,   { opacity: 1, x: 0, duration: 0.9, ease: 'power3.out' })
-      gsap.to(contentRef.current, { opacity: 1, y: 0, duration: 0.8, ease: 'power3.out', delay: 0.15 })
-      const socialIcons = socialsRef.current?.querySelectorAll('a') ?? []
-      gsap.to(socialIcons, { opacity: 1, y: 0, duration: 0.5, ease: 'power2.out', stagger: 0.1, delay: 0.5 })
-
-      let i = 0
-      intervalRef.current = setInterval(() => {
-        i = Math.min(i + 6, BIO.length)
-        setTyped(i)
-        if (i >= BIO.length) {
-          clearInterval(intervalRef.current)
-          setDone(true)
-        }
-      }, 16)
+    function playAnimation() {
+      resetAnimation()
+      gsap.to(photoRef.current, {
+        opacity: 1,
+        x: 0,
+        duration: 0.85,
+        ease: 'power3.out',
+      })
+      gsap.to(contentRef.current, {
+        opacity: 1,
+        y: 0,
+        duration: 0.75,
+        ease: 'power3.out',
+        delay: 0.12,
+      })
+      gsap.to(socialsRef.current?.querySelectorAll('a') ?? [], {
+        opacity: 1,
+        y: 0,
+        duration: 0.45,
+        stagger: 0.08,
+        ease: 'power2.out',
+        delay: 0.48,
+      })
     }
-
-    resetAnim()
 
     function onScroll() {
-      const inRange = Math.abs(scroller.scrollTop - section.offsetTop) < window.innerHeight * 0.5
-      if (inRange && !isActive)  { isActive = true;  playAnim() }
-      if (!inRange && isActive)  { isActive = false; resetAnim() }
+      const inRange =
+        Math.abs(scroller.scrollTop - section.offsetTop) <
+        window.innerHeight * 0.5
+
+      if (inRange && !isActive) {
+        isActive = true
+        playAnimation()
+      } else if (!inRange && isActive) {
+        isActive = false
+        resetAnimation()
+      }
     }
 
+    resetAnimation()
     scroller.addEventListener('scroll', onScroll, { passive: true })
-    return () => {
-      clearInterval(intervalRef.current)
-      scroller.removeEventListener('scroll', onScroll)
-    }
+    return () => scroller.removeEventListener('scroll', onScroll)
   }, [])
 
   return (
     <section ref={sectionRef} className={styles.section}>
-
-      {/* ── Left: photo + signature + socials ───────── */}
       <div ref={photoRef} className={styles.photoCol}>
-        <div className={styles.photoWrap}>
-          <div className={styles.photoFrame} data-about-photo>
-            <Image
-              src="/assets/about.png"
-              alt="Monster Fitness"
-              fill
-              quality={100}
-              sizes="(min-width: 768px) 30vw, 100vw"
-              className={styles.photoImg}
-            />
-          </div>
-          {/* <p className={styles.signature}>{profile.name.first}</p> */}
+        <div className={styles.photoFrame}>
+          <Image
+            src="/assets/about.png"
+            alt={profile.name.full}
+            fill
+            quality={100}
+            sizes="(min-width: 768px) 42vw, 100vw"
+            className={styles.photoImg}
+          />
         </div>
 
-        {/* Social icons */}
         <div ref={socialsRef} className={styles.socials}>
           {SOCIALS.map(({ Icon, href, label }) => (
             <a
@@ -115,40 +118,18 @@ export default function AboutSection() {
         </div>
       </div>
 
-      {/* ── Right: content ───────────────────────────── */}
       <div ref={contentRef} className={styles.content}>
+        <p className={styles.label}>{profile.about.label}</p>
+        <h2 className={styles.heading}>{profile.about.heading}</h2>
+        <p className={styles.subheading}>{profile.about.subheading}</p>
 
-        {/* Who I Am - label + infinite marquee */}
-        <p className={styles.whoLabel}>Badalsinh (Badalsir) — Founder & Head Coach</p>
-        <div className={styles.marqueeWrap}>
-          <div className={styles.marqueeTrack}>
-            {[...WHO_ITEMS, ...WHO_ITEMS].map((item, i) => (
-              <span key={i} className={styles.marqueeItem}>
-                {item}
-                <span className={styles.marqueeDot}>·</span>
-              </span>
-            ))}
-          </div>
+        <div className={styles.skills}>
+          {profile.skills.map(skill => (
+            <span key={skill} className={styles.skill}>{skill}</span>
+          ))}
         </div>
 
-        {/* Bio text - typewriter: all chars always in DOM, only color changes */}
-        <div className={styles.bioWrap}>
-          <p className={styles.bio}>
-            {BIO.split('').map((char, i) => (
-              <span
-                key={i}
-                className={
-                  i < typed
-                    ? (i === typed - 1 && !done ? styles.lastTyped : styles.typed)
-                    : styles.untyped
-                }
-              >
-                {char}
-              </span>
-            ))}
-          </p>
-        </div>
-
+        <p className={styles.bio}>{profile.bio}</p>
       </div>
     </section>
   )

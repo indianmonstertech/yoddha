@@ -103,11 +103,6 @@
   pointer-events: none;
 }
 
-.introMode .navMenu {
-  opacity: 0;
-  pointer-events: none;
-}
-
 @media (max-width: 767px) {
   .header { padding: 0.75rem 1rem; }
   .time   { display: none; }
@@ -126,7 +121,10 @@
 }
 
 @media (max-width: 767px) {
-  .hamburger { display: flex; }
+  .hamburger {
+    display: flex;
+    color: #ffffff;
+  }
   .emailBtn  { display: none; }
 }
 

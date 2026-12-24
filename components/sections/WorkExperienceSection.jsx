@@ -6,7 +6,7 @@ import { gsap } from '@/lib/gsap'
 import profile from '@/data/profile.json'
 import styles from '@/styles/sections/WorkExperienceSection.module.css'
 
-const EXPS = profile.experience
+const PLANS = profile.membershipPlans
 
 export default function WorkExperienceSection() {
   const sectionRef        = useRef(null)
@@ -73,11 +73,11 @@ export default function WorkExperienceSection() {
 
     function playAnim() {
       resetAnim()
-      const n  = EXPS.length
+      const n  = PLANS.length
       const tl = gsap.timeline()
       tlRef.current = tl
       tl.to(lineRef.current, { scaleX: 1, duration: 1.6, ease: 'power2.inOut' }, 0)
-      EXPS.forEach((_, i) => {
+      PLANS.forEach((_, i) => {
         const t = i === 0 ? 0.08 : 0.08 + (i / (n - 1)) * 1.44
         tl.to(dotRefs.current[i],  { scale: 1, opacity: 1, duration: 0.4, ease: 'back.out(2)' }, t)
         tl.to(cardRefs.current[i], { opacity: 1, y: 0,    duration: 0.6, ease: 'power3.out'  }, t + 0.14)
@@ -111,8 +111,8 @@ export default function WorkExperienceSection() {
       </div>
 
       <div className={styles.header}>
-        <span className={styles.label}>Training Programs</span>
-        <span className={styles.labelRight}>0{EXPS.length} Companies</span>
+        <span className={styles.label}>Membership Plans</span>
+        <span className={styles.labelRight}>0{PLANS.length} Plans</span>
       </div>
 
       <div className={styles.timeline}>
@@ -123,9 +123,9 @@ export default function WorkExperienceSection() {
 
           {/* Entry columns */}
           <div className={styles.entries}>
-            {EXPS.map((exp, i) => (
+            {PLANS.map((plan, i) => (
               <div
-                key={exp.id}
+                key={plan.id}
                 className={styles.entry}
                 onMouseEnter={() => handleCardEnter(i)}
                 onMouseLeave={() => handleCardLeave(i)}
@@ -143,25 +143,19 @@ export default function WorkExperienceSection() {
                   className={styles.card}
                 >
                   <div className={styles.cardHead}>
-                    <span className={styles.period}>{exp.period} - {exp.periodEnd}</span>
-                    <span className={styles.typeTag}>{exp.type}</span>
-                    {exp.location && <span className={styles.location}>{exp.location}</span>}
+                    <span className={styles.period}>Plan 0{i + 1}</span>
+                    <span className={styles.typeTag}>{plan.subtitle}</span>
                   </div>
-                  <h2 className={styles.company}>{exp.company}</h2>
-                  <p  className={styles.role}>{exp.role}</p>
+                  <h2 className={styles.company}>{plan.name}</h2>
+                  <p className={styles.role}>{plan.audience}</p>
                   <ul
                     ref={el => { bulletListRefs.current[i] = el }}
                     className={styles.bullets}
                   >
-                    {exp.bullets.map((b, bi) => (
-                      <li key={bi} className={styles.bullet}>{b}</li>
+                    {plan.benefits.map((benefit, bi) => (
+                      <li key={bi} className={styles.bullet}>{benefit}</li>
                     ))}
                   </ul>
-                  <div className={styles.stack}>
-                    {exp.tech.map(t => (
-                      <span key={t} className={styles.tag}>{t}</span>
-                    ))}
-                  </div>
                 </div>
 
               </div>

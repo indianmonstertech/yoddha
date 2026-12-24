@@ -18,6 +18,50 @@
   },
   "available": true,
   "bio": "Hello! I am Badalsinh, an IT Engineer turned passionate fitness coach and educator. My mission is not simply to run a gym—it is to build disciplined, healthy, and physically resilient youth. I have earned an internationally recognized certification from the WSWCF Academy (World Street Workout and Calisthenics Federation) after completing its rigorous English-language curriculum and examinations. WSWCF is the world’s premier governing body setting international standards for calisthenics and bodyweight training. I firmly believe that combining scientific training, proper technique, and Indian values can transform any ordinary individual into an Olympic-caliber athlete. Yoddha The Powerhouse is the realization of years of experience, research, and a dream to give the youth of Deesa and Aseda a world-class athletic platform.",
+  "about": {
+    "label": "About Yoddha",
+    "heading": "Who We Are?",
+    "subheading": "Badalsinh (Badalsir) — Founder & Head Coach"
+  },
+  "team": {
+    "label": "Our Team",
+    "heading": "Coaching Staff",
+    "intro": "Meet the dedicated coaches driving results at Yoddha The Powerhouse.",
+    "coaches": [
+      {
+        "id": 1,
+        "name": "Badalsir",
+        "role": "Founder & Head Coach",
+        "specialty": "WSWCF Certified Calisthenics, Athletic Conditioning, Talwarbazi & Lathibazi",
+        "profile": "IT Engineer & internationally certified coach. Mentor to hundreds of youth and competitive boxers.",
+        "initials": "BS"
+      },
+      {
+        "id": 2,
+        "name": "Senior Strength & Functional Coach",
+        "role": "3+5 Years Experience",
+        "specialty": "Calisthenics, Gymnastics, Functional & Strength Training",
+        "profile": "3 years of coaching at our institute alongside 5 years of dedicated personal training experience. Master of form and technique.",
+        "initials": "SC"
+      },
+      {
+        "id": 3,
+        "name": "Combat & Boxing Coach",
+        "role": "",
+        "specialty": "Boxing Mechanics, Sparring, Speed & Agility",
+        "profile": "Specializes in building match stamina, ring IQ, and explosive punching power for competitive athletes.",
+        "initials": "BC"
+      },
+      {
+        "id": 4,
+        "name": "Yoga & Recovery Expert",
+        "role": "",
+        "specialty": "Mobility, Pranayama, Flexibility & Injury Prevention",
+        "profile": "Dedicated specialist keeping athletes injury-free while enhancing mental clarity and recovery speed.",
+        "initials": "YR"
+      }
+    ]
+  },
   "stats": [
     { "value": "3+",  "label": "Years Experience" },
     { "value": "100+", "label": "Training Completed" },
@@ -107,6 +151,74 @@
       "tech": ["React.js", "Node.js", "FastAPI", "Redis", "BullMQ", "MongoDB", "Python"]
     }
   ],
+  "membershipPlans": [
+    {
+      "id": 1,
+      "name": "Basic Yoddha",
+      "subtitle": "Essential Plan",
+      "audience": "Beginners starting their fitness journey.",
+      "benefits": [
+        "Full gym & strength area access",
+        "Foundational guidance",
+        "General batch training"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Pro Yoddha",
+      "subtitle": "Transformation & Skill",
+      "audience": "Members targeting fat loss, muscle gain, or calisthenics/boxing skills.",
+      "benefits": [
+        "Gym + Calisthenics + Boxing + Yoga",
+        "Customized diet guidance",
+        "Progress tracking"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Elite Yoddha",
+      "subtitle": "Complete Warrior Package",
+      "audience": "Youth and athletes aiming to become all-round warriors.",
+      "benefits": [
+        "All programs: Gym, Calisthenics, Boxing, Yoga, Talwarbazi & Lathibazi",
+        "Recovery support",
+        "Personal attention"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Champion Athlete",
+      "subtitle": "1-on-1 / Olympic Prep",
+      "audience": "Competitive athletes preparing for tournaments, boxing matches, or Olympic trials.",
+      "benefits": [
+        "Direct 1-on-1 coaching with Badalsir",
+        "Sports science analysis",
+        "Specialized recovery protocols"
+      ]
+    }
+  ],
+  "athleteDevelopment": {
+    "heading": "From Grassroots Talent to Olympic Champion",
+    "intro": "We go beyond ordinary weight loss by building athletes capable of winning medals for the nation. Our development system stands on four core pillars:",
+    "pillars": [
+      {
+        "title": "Olympic Strength & Conditioning",
+        "description": "Building explosive power, acceleration, and speed using 100m & 200m sprint tracks, ABC running drills, hurdles, and agility cones."
+      },
+      {
+        "title": "Sports Science & Biomechanics",
+        "description": "Scientific analysis of running gait, lifting posture, and movement mechanics to unlock 100% of each athlete’s physical potential."
+      },
+      {
+        "title": "Nutrition & Recovery",
+        "description": "Pairing hard training with structured nutrition, sleep optimization, yoga, and recovery protocols to rebuild the body stronger every day."
+      },
+      {
+        "title": "Warrior Mindset",
+        "description": "Psychological conditioning and discipline training to help athletes stay calm, composed, and lethal under competitive pressure."
+      }
+    ]
+  },
   "projects": [
     {
       "id": 1,
